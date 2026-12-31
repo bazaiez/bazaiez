@@ -1,14 +1,14 @@
-<img alt="0xFennek, security architect. A fox in black and white grain, lit in red" src="banner.png" width="100%">
+<img alt="0xFennek, securing AI and data. A fox in black and white grain, lit in red" src="banner.png" width="100%">
 
 ```text
 subject      0xFennek
 seen at      Microsoft, Germany
 day job      Cloud Solution Architect, Data and AI Security
-looks for    data that ended up in the wrong place
-             access nobody remembers giving
-             AI that can see more than it should
+after dark   how AI gets attacked, and how it can defend
 before that  ███████████ ██████ ████████
 ```
+
+<img alt="A desert at night. Two eyes in a den: securing AI and data. A fox in front of a red moon: offensive AI. A raven on a mast: AI for defence. A red signal runs from one to the next" src="world.gif" width="100%">
 
 Left behind so far:
 
