@@ -12,9 +12,9 @@ before that  ███████████ ██████ ████�
 
 Left behind so far:
 
-<img alt="AIRA, AI Readiness Assessment. A raven with an amber eye" src="aira.png" width="100%">
+<a href="https://github.com/bazaiez/aira-showcase"><img alt="AIRA, AI Readiness Assessment. A raven with an amber eye" src="aira.png" width="100%"></a>
 
-🔒 **AIRA**, 2026<br>Is a company ready to use AI on its own data? 234 controls and a scan that only reads. TypeScript and PowerShell. Still locked.
+🔒 **[AIRA](https://github.com/bazaiez/aira-showcase)**, 2026<br>Is a company ready to use AI on its own data? 234 controls and a scan that only reads. TypeScript and PowerShell. The code is still locked, the tour is open.
 
 🔑 **[PurviewRBAC](https://github.com/bazaiez/PurviewRBAC)**, 2026<br>Finds people with too much power in Microsoft Purview. PowerShell.
 
